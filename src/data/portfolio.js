@@ -112,17 +112,19 @@ export const internship = {
 
 // Fill in title, issuer, year and link to turn a placeholder into a certificate.
 export const certifications = [
-  { category: 'Technical certification', title: '', issuer: '', year: '', link: '' },
-  { category: 'AI and Machine Learning course', title: '', issuer: '', year: '', link: '' },
-  { category: 'Python certification', title: '', issuer: '', year: '', link: '' },
-  { category: 'Web development certification', title: '', issuer: '', year: '', link: '' },
-  { category: 'Internship certificate', title: '', issuer: '', year: '', link: '' },
+  { category: 'IoT course', title: 'Introduction to IoT', issuer: 'IIT Kharagpur', year: '', link: 'certificates/iot-iit-kharagpur.pdf' },
+  { category: 'Computer science course', title: 'Social Networks', issuer: 'IIT Ropar', year: '', link: 'certificates/social-networks-iit-ropar.pdf' },
+  { category: 'Job simulation', title: 'GenAI-Powered Data Analytics Job Simulation', issuer: 'TATA', year: '', link: 'certificates/tata-genai-analytics.pdf' },
+  { category: 'Job simulation', title: 'Cybersecurity Analyst Job Simulation', issuer: 'TATA', year: '', link: 'certificates/tata-cybersecurity.pdf' },
+  { category: 'Job simulation', title: 'Data Analytics Job Simulation', issuer: 'Deloitte Australia', year: '2026', link: 'certificates/deloitte-data-analytics.pdf' },
+  { category: 'Hackathon', title: 'Certificate of Participation, HackX Hackathon', issuer: 'HackX', year: '', link: 'certificates/hackx-participation.pdf' },
+  { category: 'Award', title: 'Certificate of Appreciation: Enthusiastic Learner', issuer: 'BEST Foundation', year: '2026', link: 'certificates/best-enthusiastic-learner.pdf' },
 ];
 
 export const achievements = [
-  { category: 'Academics', icon: 'graduation', items: ['CGPA of 8.80/10 in B.Tech CSE (AI)', '84.9% in Higher Secondary'] },
-  { category: 'Technical events', icon: 'calendar', items: [] },
-  { category: 'Hackathons', icon: 'rocket', items: [] },
+  { category: 'Academics', icon: 'graduation', items: ['CGPA of 8.78 in B.E CSE (AI)', 'Certificate of Appreciation (Enthusiastic Learner), BEST Foundation, May 2026'] },
+  { category: 'Technical events', icon: 'calendar', items: ['EVENT NAME, COLLEGE, YEAR'] },
+  { category: 'Hackathons', icon: 'rocket', items: ['Participated in HackX Hackathon'] },
   { category: 'Coding achievements', icon: 'terminal', items: [] },
   { category: 'Workshops', icon: 'presentation', items: [] },
 ];
