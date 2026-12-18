@@ -17,7 +17,7 @@ export const profile = {
     'Aspiring AI and Software Developer passionate about developing practical solutions using modern technologies.',
   photo: 'images/profile.jpeg',
   resume: 'resume.pdf', // file goes in public/
-  resumeDownloadName: 'J_Karthik_Resume.pdf',
+  resumeDownloadName: 'Karthik_Jangala_Resume.pdf',
 };
 
 export const links = {
@@ -34,7 +34,7 @@ export const contactForm = {
 
 export const about = {
   paragraphs: [
-    'I am pursuing a B.Tech in Computer Science and Engineering with a specialisation in Artificial Intelligence at SIMATS Engineering, Chennai, currently in my 3rd year with a CGPA of 8.80 out of 10.',
+    'I am pursuing a B.Tech in Computer Science and Engineering with a specialisation in Artificial Intelligence at SIMATS Engineering, Chennai, currently in my 3rd year with a CGPA of 8.74 out of 10.',
     'My interest lies where AI meets software engineering. I have been building a foundation in Python, Java, C and C++, working with NumPy and Pandas for data analysis, and learning the fundamentals of machine learning.',
     'On the application side, I built a Business CRM mobile app with Flutter, a PHP backend, MySQL and Firebase. It taught me how the screen, the API and the database have to agree with each other, and how to test until they do.',
     'I like to break a problem into small parts, understand each one, and then build something people can actually use.',
@@ -48,7 +48,7 @@ export const education = [
     school: 'SIMATS Engineering, Chennai',
     status: 'Currently in 3rd year',
     scoreLabel: 'CGPA',
-    score: '8.80/10',
+    score: '8.74/10',
   },
   {
     title: 'Higher Secondary Education',
@@ -122,8 +122,8 @@ export const certifications = [
 ];
 
 export const achievements = [
-  { category: 'Academics', icon: 'graduation', items: ['CGPA of 8.78 in B.E CSE (AI)', 'Certificate of Appreciation (Enthusiastic Learner), BEST Foundation, May 2026'] },
-  { category: 'Technical events', icon: 'calendar', items: ['EVENT NAME, COLLEGE, YEAR'] },
+  { category: 'Academics', icon: 'graduation', items: ['CGPA of 8.74 in B.Tech CSE (AI)', 'Certificate of Appreciation (Enthusiastic Learner), BEST Foundation, May 2026'] },
+  { category: 'Technical events', icon: 'calendar', items: [] },
   { category: 'Hackathons', icon: 'rocket', items: ['Participated in HackX Hackathon'] },
   { category: 'Coding achievements', icon: 'terminal', items: [] },
   { category: 'Workshops', icon: 'presentation', items: [] },

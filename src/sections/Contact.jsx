@@ -81,10 +81,14 @@ export default function Contact() {
     }
 
     // 2) No service: hand off to the visitor's email app. Nothing is sent from this page.
-    if (links.email) {
-      const body = `${values.message}\n\nFrom: ${values.name} (${values.email})`;
-      window.location.href = `mailto:${links.email}?subject=${encodeURIComponent(values.subject)}&body=${encodeURIComponent(body)}`;
-      setStatus({ type: 'ok', text: 'A draft should open in your email app. Press send there to deliver it.' });
+        if (links.email) {
+      const subject = encodeURIComponent(values.subject);
+      const body = encodeURIComponent(`${values.message}\n\nFrom: ${values.name} (${values.email})`);
+      const url = links.email.endsWith('@gmail.com')
+        ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(links.email)}&su=${subject}&body=${body}`
+        : `mailto:${links.email}?subject=${subject}&body=${body}`;
+      window.open(url, '_blank', 'noopener');
+      setStatus({ type: 'ok', text: 'A draft should open in a new tab. Press send there to deliver it.' });
       return;
     }
 

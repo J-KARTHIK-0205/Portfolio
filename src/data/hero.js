@@ -2,13 +2,13 @@
 export const hero = {
   brandTop: '',
   brandBottom: 'KARTHIK JANGALA',
-  tagline: 'AI ENTHUSIAST · SOFTWARE DEVELOPER',
+  tagline: 'AI enthusiast and software developer',
   location: 'Chennai, India',
   status: 'Open to Internships',
   photo: 'images/profile.jpeg', // file in public/images/
   cards: [
-    { label: 'CURRENT FOCUS', value: 'Artificial Intelligence · Software · Full-Stack' },
-    { label: 'EDUCATION', value: 'B.Tech CSE (AI) · CGPA 8.80' },
-    { label: 'CSE - AI', value: 'Artificial Intelligence' },
+    { label: 'Current focus', value: 'AI/ML, software and full-stack' },
+    { label: 'Education', value: 'B.Tech CSE (AI), CGPA 8.74' },
+    { label: 'Specialization', value: 'Artificial Intelligence' },
   ],
 };
