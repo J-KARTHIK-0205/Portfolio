@@ -21,9 +21,9 @@ export const profile = {
 };
 
 export const links = {
-  github: '', // 'https://github.com/J-KARTHIK-0205'
-  linkedin: '', // 'https://www.linkedin.com/in/jangala-karthik-3a0aa633b/'
-  email: '', // 'jangalakarthik9@gmail.com'
+  github: 'https://github.com/J-KARTHIK-0205',
+  linkedin: 'https://www.linkedin.com/in/jangala-karthik-3a0aa633b',
+  email: 'jangalakarthik9@gmail.com',
 };
 
 export const contactForm = {
@@ -80,7 +80,11 @@ export const featuredProject = {
     'Integrated MySQL and Firebase for data and authentication.',
     'Implemented create, read, update and delete (CRUD) operations across the app.',
   ],
-  github: '', // 'https://github.com/your-username/business-crm'
+  // One button is shown per repository. Add or remove lines as needed.
+  repos: [
+    { label: 'Mobile app code', url: 'https://github.com/J-KARTHIK-0205/business-crm-mobile-app' },
+    { label: 'API code', url: 'https://github.com/J-KARTHIK-0205/business-crm-api' },
+  ],
 };
 
 // Planned work. These are shown with an "Upcoming" label.

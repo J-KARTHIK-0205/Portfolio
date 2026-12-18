@@ -22,9 +22,11 @@ export default function Projects() {
             <button type="button" className="btn btn-primary" onClick={() => setOpen(true)}>
               <Info size={18} /> Project details
             </button>
-            <ExternalLink href={crm.github} label="project GitHub repository" className="btn btn-ghost">
-              <Github size={18} /> GitHub repository
-            </ExternalLink>
+            {crm.repos.map((r) => (
+              <ExternalLink key={r.url} href={r.url} label={`${crm.title} ${r.label} on GitHub`} className="btn btn-ghost">
+                <Github size={18} /> {r.label}
+              </ExternalLink>
+            ))}
           </div>
         </div>
 
