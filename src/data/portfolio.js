@@ -87,18 +87,13 @@ export const featuredProject = {
   ],
 };
 
-// Planned work. These are shown with an "Upcoming" label.
-export const upcomingProjects = [
-  { title: 'Machine learning project', icon: 'brain', description: 'A prediction or classification model trained and evaluated on a real dataset.', stack: ['Python', 'Pandas', 'NumPy'], github: '' },
-  { title: 'Data analysis project', icon: 'chart', description: 'Exploring a public dataset and presenting the findings clearly.', stack: ['Python', 'Pandas', 'SQL'], github: '' },
-  { title: 'Full-stack web application', icon: 'layers', description: 'A web app with its own interface, API and database.', stack: ['HTML', 'CSS', 'JavaScript', 'MySQL'], github: '' },
-];
+export const upcomingProjects = [];
 
 export const internship = {
   role: 'Application Development Intern',
   project: 'Business CRM Mobile Application',
-  organization: '', // add the company name
-  duration: '', // e.g. 'May 2026 to July 2026'
+  organization: 'Visanka Technologies Pvt. Ltd. , Chennai',
+  duration: '02-11-2026 to 02-12-2026',
   summary: 'Developed a Business CRM mobile application, working across the app, the API and the database.',
   highlights: [
     { title: 'Application development', text: 'Built the screens and workflows of the mobile app.' },
@@ -123,8 +118,6 @@ export const certifications = [
 
 export const achievements = [
   { category: 'Academics', icon: 'graduation', items: ['CGPA of 8.74 in B.Tech CSE (AI)', 'Certificate of Appreciation (Enthusiastic Learner), BEST Foundation, May 2026'] },
-  { category: 'Technical events', icon: 'calendar', items: [] },
   { category: 'Hackathons', icon: 'rocket', items: ['Participated in HackX Hackathon'] },
-  { category: 'Coding achievements', icon: 'terminal', items: [] },
-  { category: 'Workshops', icon: 'presentation', items: [] },
+  { category: 'Coding achievements', icon: 'terminal', items: ['Participated in ClashCode, The Ultimate Coding Battle (InfoTechiezz, on Unstop)'] },
 ];

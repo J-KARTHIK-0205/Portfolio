@@ -11,7 +11,11 @@ export default function Projects() {
   const [open, setOpen] = useState(false);
 
   return (
-    <Section id="projects" title="Projects" lead="One completed application, with more on the way.">
+    <Section
+      id="projects"
+      title="Projects"
+      lead={upcomingProjects.length ? 'One completed application, with more on the way.' : 'A full application, from the mobile screens to the database.'}
+    >
       <article className="card featured">
         <div className="featured-text">
           <h3>{crm.title}</h3>
@@ -43,6 +47,7 @@ export default function Projects() {
         </figure>
       </article>
 
+      {upcomingProjects.length > 0 && (
       <div className="upcoming-grid">
         {upcomingProjects.map((p) => {
           const Icon = ICONS[p.icon] || Layers;
@@ -62,6 +67,7 @@ export default function Projects() {
           );
         })}
       </div>
+      )}
 
       <ProjectModal project={crm} open={open} onClose={() => setOpen(false)} />
     </Section>

@@ -12,7 +12,7 @@ const EMAIL_BODY =
   'Regards,\n' +
   '[Your name]';
 
-function buildMailLink(email) {
+export function buildMailLink(email) {
   if (!email) return '';
   const subject = encodeURIComponent(EMAIL_SUBJECT);
   const body = encodeURIComponent(EMAIL_BODY);
