@@ -3,6 +3,7 @@ import Navbar from './components/Navbar.jsx';
 import Footer from './components/Footer.jsx';
 import ScrollToTop from './components/ScrollToTop.jsx';
 import Toast from './components/Toast.jsx';
+import CursorLight from './components/CursorLight.jsx';
 import Hero from './sections/Hero.jsx';
 import About from './sections/About.jsx';
 import Education from './sections/Education.jsx';
@@ -33,6 +34,7 @@ export default function App() {
       <Footer />
       <ScrollToTop />
       <Toast />
+      <CursorLight />
     </MotionConfig>
   );
 }

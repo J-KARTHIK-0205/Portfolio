@@ -1,14 +1,17 @@
 import { useState } from 'react';
-import { BrainCircuit, ChartColumn, Database, Flame, Github, Info, Layers, Server, Smartphone } from 'lucide-react';
+import { BrainCircuit, ChartColumn, Github, Info, Layers } from 'lucide-react';
 import Section from '../components/Section.jsx';
 import ExternalLink from '../components/ExternalLink.jsx';
+import { CodeWindow, CodeViewer } from '../components/CodeShowcase.jsx';
 import ProjectModal from '../components/ProjectModal.jsx';
 import { featuredProject as crm, upcomingProjects } from '../data/portfolio.js';
+import { codeFiles, codeIsSample } from '../data/codeSamples.js';
 
 const ICONS = { brain: BrainCircuit, chart: ChartColumn, layers: Layers };
 
 export default function Projects() {
   const [open, setOpen] = useState(false);
+  const [codeOpen, setCodeOpen] = useState(false);
 
   return (
     <Section
@@ -34,17 +37,9 @@ export default function Projects() {
           </div>
         </div>
 
-        <figure className="architecture">
-          <div className="node"><Smartphone size={22} /><span><b>Flutter app</b>Dart frontend</span></div>
-          <div className="wire" />
-          <div className="node"><Server size={22} /><span><b>PHP API</b>Backend and CRUD</span></div>
-          <div className="wire" />
-          <div className="node-pair">
-            <div className="node"><Database size={22} /><span><b>MySQL</b>Records</span></div>
-            <div className="node"><Flame size={22} /><span><b>Firebase</b>Authentication</span></div>
-          </div>
-          <figcaption>How the application fits together</figcaption>
-        </figure>
+        <div className="code-figure">
+          <CodeWindow files={codeFiles} isSample={codeIsSample} onOpen={() => setCodeOpen(true)} />
+        </div>
       </article>
 
       {upcomingProjects.length > 0 && (
@@ -69,6 +64,7 @@ export default function Projects() {
       </div>
       )}
 
+      <CodeViewer files={codeFiles} repos={crm.repos} isSample={codeIsSample} open={codeOpen} onClose={() => setCodeOpen(false)} />
       <ProjectModal project={crm} open={open} onClose={() => setOpen(false)} />
     </Section>
   );

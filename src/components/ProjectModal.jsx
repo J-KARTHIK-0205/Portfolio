@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Check, X } from 'lucide-react';
+import { Check, Database, Flame, Server, Smartphone, X } from 'lucide-react';
 
 /** Uses the native <dialog>, which handles focus trapping and the Escape key. */
 export default function ProjectModal({ project, open, onClose }) {
@@ -35,6 +35,17 @@ export default function ProjectModal({ project, open, onClose }) {
             <li key={d}><Check size={16} />{d}</li>
           ))}
         </ul>
+        <h4>How it fits together</h4>
+        <figure className="architecture arch-in-modal">
+          <div className="node"><Smartphone size={22} /><span><b>Flutter app</b>Dart frontend</span></div>
+          <div className="wire" />
+          <div className="node"><Server size={22} /><span><b>PHP API</b>Backend and CRUD</span></div>
+          <div className="wire" />
+          <div className="node-pair">
+            <div className="node"><Database size={22} /><span><b>MySQL</b>Records</span></div>
+            <div className="node"><Flame size={22} /><span><b>Firebase</b>Authentication</span></div>
+          </div>
+        </figure>
         <h4>Features</h4>
         <ul className="chips">
           {project.features.map((f) => <li key={f}>{f}</li>)}

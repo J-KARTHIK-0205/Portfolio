@@ -5,6 +5,19 @@ import { profile } from '../data/portfolio.js';
 import { hero } from '../data/hero.js';
 
 export default function Hero() {
+  // Tilts the photo towards the mouse (desktop only)
+  const tilt = (e) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width - 0.5;
+    const py = (e.clientY - r.top) / r.height - 0.5;
+    e.currentTarget.style.setProperty('--ry', `${px * 14}deg`);
+    e.currentTarget.style.setProperty('--rx', `${-py * 14}deg`);
+  };
+  const untilt = (e) => {
+    e.currentTarget.style.setProperty('--rx', '0deg');
+    e.currentTarget.style.setProperty('--ry', '0deg');
+  };
+
   return (
     <section id="home" className="lead-hero">
       <motion.div
@@ -28,7 +41,7 @@ export default function Hero() {
         </div>
 
         <div className="lead-side">
-          <div className="avatar">
+          <div className="avatar" onMouseMove={tilt} onMouseLeave={untilt}>
             <img src={hero.photo} alt={`Portrait of ${profile.name}`} />
           </div>
           <dl className="fact-list">
