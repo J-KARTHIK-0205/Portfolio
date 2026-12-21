@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+/* ===== Opening animation ===== */
+.open {
+  position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 55%, rgba(255, 111, 82, .16), transparent 55%),
+    rgba(7, 9, 8, .9);
+  -webkit-backdrop-filter: blur(22px); backdrop-filter: blur(22px);
+  transition: opacity .9s ease, -webkit-backdrop-filter .9s ease, backdrop-filter .9s ease;
+  cursor: pointer;
+}
+.open.out { opacity: 0; -webkit-backdrop-filter: blur(0); backdrop-filter: blur(0); pointer-events: none; }
+
+.open-word {
+  position: relative; display: grid; margin: 0; padding: 0 .1em;
+  font: 400 clamp(3.2rem, 12vw, 8rem)/1.25 'Great Vibes', 'Brush Script MT', cursive;
+  color: #fff3ea; white-space: nowrap; text-align: center;
+  clip-path: inset(-30% 100% -30% -10%);
+}
+.open-word .half {
+  grid-area: 1 / 1; display: block;
+  text-shadow: 0 0 4px rgba(255, 190, 150, .9), 0 0 16px rgba(255, 111, 82, .75), 0 0 42px rgba(255, 111, 82, .45);
+}
+.open-word .top { clip-path: inset(-60% -30% 50% -30%); }
+.open-word .bottom { clip-path: inset(50% -30% -60% -30%); }
+
+.open.go .open-word { animation: openWrite 1.5s cubic-bezier(.55, .1, .3, 1) .15s forwards; }
+@keyframes openWrite { to { clip-path: inset(-30% -10% -30% -10%); } }
+
+/* the bright streak that cuts through the name */
+.open-streak {
+  position: absolute; left: 0; top: 50%; width: 100%; height: 2px; opacity: 0;
+  transform: translateX(-110%) rotate(-2.5deg);
+  background: linear-gradient(90deg, transparent, #fff 35%, #fff 65%, transparent);
+  box-shadow: 0 0 12px 2px rgba(255, 220, 190, .9), 0 0 36px 6px rgba(255, 111, 82, .6);
+}
+.open.slash .open-streak { animation: openStreak 1s cubic-bezier(.45, 0, .35, 1) forwards; }
+@keyframes openStreak {
+  0% { opacity: 1; transform: translateX(-110%) rotate(-2.5deg); }
+  100% { opacity: 1; transform: translateX(110%) rotate(-2.5deg); }
+}
+.open.slash .top { animation: openTop .8s .45s cubic-bezier(.3, 0, .2, 1) forwards; }
+.open.slash .bottom { animation: openBottom .8s .45s cubic-bezier(.3, 0, .2, 1) forwards; }
+@keyframes openTop { to { transform: translate(-26px, -10px) skewX(-8deg); opacity: 0; filter: blur(4px); } }
+@keyframes openBottom { to { transform: translate(26px, 10px) skewX(-8deg); opacity: 0; filter: blur(4px); } }
+
+.open-skip {
+  position: absolute; bottom: 1.6rem; left: 0; right: 0; margin: 0; text-align: center;
+  font: 500 .8rem system-ui, sans-serif; color: rgba(255, 243, 234, .5);
+  opacity: 0; animation: openFade .6s 1s forwards;
+}
+@keyframes openFade { to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .open { display: none; }
+}
