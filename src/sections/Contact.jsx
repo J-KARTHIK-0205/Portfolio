@@ -21,7 +21,7 @@ export default function Contact() {
         <div>
           <p className="contact-status"><span className="dot" />Open to internships</p>
           <p className="contact-big">
-            I am open to internships and placement opportunities in AI, software and full-stack development.
+            I am open to internships and placement opportunities in AI, software and Frontend Development.
           </p>
           <div className="contact-cta">
             <ExternalLink href={mail} label="Email me" className="btn btn-primary">

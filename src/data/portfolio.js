@@ -39,7 +39,7 @@ export const about = {
     'On the application side, I built a Business CRM mobile app with Flutter, a PHP backend, MySQL and Firebase. It taught me how the screen, the API and the database have to agree with each other, and how to test until they do.',
     'I like to break a problem into small parts, understand each one, and then build something people can actually use.',
   ],
-  interests: ['Artificial Intelligence', 'Machine Learning', 'Software Development', 'Data Science', 'Full-Stack Development'],
+  interests: ['Artificial Intelligence', 'Machine Learning', 'Software Development', 'Data Science', 'Frontend Development', 'Web Development', 'Mobile App Development'],
 };
 
 export const education = [
